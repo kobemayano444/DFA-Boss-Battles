@@ -1595,7 +1595,6 @@ footer {
 }
 
 /* ============================================================
-   FIVE-BOSS RUSH: progression, extra boss themes and ending
    BOSS RUSH: progression, boss themes and ending
    ============================================================ */
 
@@ -1850,7 +1849,6 @@ footer {
         padding-bottom: 5px;
         scroll-snap-type: x proximity;
     }
-    .level-tab {
     .level-pair {
         flex: 0 0 185px;
         scroll-snap-align: start;
@@ -1858,7 +1856,6 @@ footer {
     .rush-complete-card { padding: 38px 22px; }
 }
 
-/* Short graph captions prevent text collisions on the seven-state final boss. */
 /* Short graph captions keep closely spaced state labels legible. */
 .state-node.generated .node-caption {
     font-size: 11px;
